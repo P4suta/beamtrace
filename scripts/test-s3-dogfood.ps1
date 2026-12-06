@@ -12,7 +12,7 @@ if (-not $dogfoodRoot.StartsWith($buildRoot, [StringComparison]::OrdinalIgnoreCa
 $certRoot = Join-Path $dogfoodRoot 'certs'
 $containerName = "beamtrace-s3-dogfood-$PID"
 # renovate: datasource=docker depName=alpine/openssl
-$opensslImage = 'alpine/openssl:3.5.9@sha256:59c5cb51e536d40587667229468b007a2a6cae1705397e59e5f7774c08b74029'
+$opensslImage = 'alpine/openssl:3.5.9@sha256:b5d60ce9b9a318fa4efda9b0cd2111fa1e536342072885e8e2ce37c40f653ed9'
 # renovate: datasource=docker depName=versity/versitygw
 $gatewayImage = 'versity/versitygw:v1.11.0@sha256:8319a530d08d537426e2f855bae5280709795dc73a3f0c347973ef915d6343c5'
 $accessKey = 'beamtrace-dogfood'
